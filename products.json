@@ -1,0 +1,502 @@
+[
+  {
+    "id": 1,
+    "name": "Laptop Pro 15",
+    "category": "Electronics",
+    "brand": "TechX",
+    "price": 75000,
+    "stock": 12,
+    "rating": 4.6,
+    "discount": 10
+  },
+  {
+    "id": 2,
+    "name": "Laptop Air 13",
+    "category": "Electronics",
+    "brand": "TechX",
+    "price": 65000,
+    "stock": 18,
+    "rating": 4.4,
+    "discount": 8
+  },
+  {
+    "id": 3,
+    "name": "Gaming Laptop",
+    "category": "Electronics",
+    "brand": "GamePro",
+    "price": 95000,
+    "stock": 8,
+    "rating": 4.7,
+    "discount": 12
+  },
+  {
+    "id": 4,
+    "name": "Smartphone X",
+    "category": "Electronics",
+    "brand": "Mobio",
+    "price": 35000,
+    "stock": 30,
+    "rating": 4.3,
+    "discount": 5
+  },
+  {
+    "id": 5,
+    "name": "Smartphone Lite",
+    "category": "Electronics",
+    "brand": "Mobio",
+    "price": 22000,
+    "stock": 45,
+    "rating": 4.1,
+    "discount": 7
+  },
+  {
+    "id": 6,
+    "name": "Wireless Headphones",
+    "category": "Electronics",
+    "brand": "SoundMax",
+    "price": 5000,
+    "stock": 50,
+    "rating": 4.5,
+    "discount": 15
+  },
+  {
+    "id": 7,
+    "name": "Bluetooth Speaker",
+    "category": "Electronics",
+    "brand": "SoundMax",
+    "price": 3200,
+    "stock": 40,
+    "rating": 4.2,
+    "discount": 10
+  },
+  {
+    "id": 8,
+    "name": "Mechanical Keyboard",
+    "category": "Electronics",
+    "brand": "KeyPro",
+    "price": 4500,
+    "stock": 22,
+    "rating": 4.4,
+    "discount": 6
+  },
+  {
+    "id": 9,
+    "name": "Gaming Mouse",
+    "category": "Electronics",
+    "brand": "KeyPro",
+    "price": 2800,
+    "stock": 35,
+    "rating": 4.3,
+    "discount": 8
+  },
+  {
+    "id": 10,
+    "name": "4K Monitor",
+    "category": "Electronics",
+    "brand": "ViewTech",
+    "price": 28000,
+    "stock": 15,
+    "rating": 4.6,
+    "discount": 9
+  },
+  {
+    "id": 11,
+    "name": "Men's Sneakers",
+    "category": "Fashion",
+    "brand": "Stride",
+    "price": 3000,
+    "stock": 60,
+    "rating": 4.2,
+    "discount": 20
+  },
+  {
+    "id": 12,
+    "name": "Women's Sandals",
+    "category": "Fashion",
+    "brand": "Stride",
+    "price": 2500,
+    "stock": 55,
+    "rating": 4.1,
+    "discount": 18
+  },
+  {
+    "id": 13,
+    "name": "Men's Jacket",
+    "category": "Fashion",
+    "brand": "UrbanWear",
+    "price": 4500,
+    "stock": 25,
+    "rating": 4.4,
+    "discount": 15
+  },
+  {
+    "id": 14,
+    "name": "Women's Handbag",
+    "category": "Fashion",
+    "brand": "UrbanWear",
+    "price": 3800,
+    "stock": 30,
+    "rating": 4.3,
+    "discount": 12
+  },
+  {
+    "id": 15,
+    "name": "Sports T-Shirt",
+    "category": "Fashion",
+    "brand": "ActiveFit",
+    "price": 1200,
+    "stock": 75,
+    "rating": 4,
+    "discount": 25
+  },
+  {
+    "id": 16,
+    "name": "Office Chair",
+    "category": "Furniture",
+    "brand": "HomeEase",
+    "price": 8500,
+    "stock": 20,
+    "rating": 4.5,
+    "discount": 10
+  },
+  {
+    "id": 17,
+    "name": "Study Table",
+    "category": "Furniture",
+    "brand": "HomeEase",
+    "price": 9500,
+    "stock": 18,
+    "rating": 4.4,
+    "discount": 8
+  },
+  {
+    "id": 18,
+    "name": "Bookshelf",
+    "category": "Furniture",
+    "brand": "WoodCraft",
+    "price": 7000,
+    "stock": 12,
+    "rating": 4.3,
+    "discount": 5
+  },
+  {
+    "id": 19,
+    "name": "Sofa Set",
+    "category": "Furniture",
+    "brand": "WoodCraft",
+    "price": 45000,
+    "stock": 5,
+    "rating": 4.7,
+    "discount": 15
+  },
+  {
+    "id": 20,
+    "name": "Dining Table",
+    "category": "Furniture",
+    "brand": "WoodCraft",
+    "price": 30000,
+    "stock": 7,
+    "rating": 4.6,
+    "discount": 12
+  },
+  {
+    "id": 21,
+    "name": "Microwave Oven",
+    "category": "Appliances",
+    "brand": "HeatWave",
+    "price": 12000,
+    "stock": 25,
+    "rating": 4.3,
+    "discount": 10
+  },
+  {
+    "id": 22,
+    "name": "Refrigerator",
+    "category": "Appliances",
+    "brand": "CoolTech",
+    "price": 38000,
+    "stock": 10,
+    "rating": 4.5,
+    "discount": 8
+  },
+  {
+    "id": 23,
+    "name": "Washing Machine",
+    "category": "Appliances",
+    "brand": "CleanPro",
+    "price": 28000,
+    "stock": 14,
+    "rating": 4.4,
+    "discount": 9
+  },
+  {
+    "id": 24,
+    "name": "Air Conditioner",
+    "category": "Appliances",
+    "brand": "CoolTech",
+    "price": 42000,
+    "stock": 9,
+    "rating": 4.6,
+    "discount": 11
+  },
+  {
+    "id": 25,
+    "name": "Water Purifier",
+    "category": "Appliances",
+    "brand": "PureLife",
+    "price": 9000,
+    "stock": 28,
+    "rating": 4.2,
+    "discount": 7
+  },
+  {
+    "id": 26,
+    "name": "Novel Collection",
+    "category": "Books",
+    "brand": "ReadMore",
+    "price": 1500,
+    "stock": 100,
+    "rating": 4.7,
+    "discount": 20
+  },
+  {
+    "id": 27,
+    "name": "Programming Guide",
+    "category": "Books",
+    "brand": "CodePress",
+    "price": 2200,
+    "stock": 80,
+    "rating": 4.8,
+    "discount": 15
+  },
+  {
+    "id": 28,
+    "name": "Data Science Handbook",
+    "category": "Books",
+    "brand": "CodePress",
+    "price": 2800,
+    "stock": 60,
+    "rating": 4.9,
+    "discount": 18
+  },
+  {
+    "id": 29,
+    "name": "Placement Prep Book",
+    "category": "Books",
+    "brand": "CareerPath",
+    "price": 1800,
+    "stock": 90,
+    "rating": 4.6,
+    "discount": 12
+  },
+  {
+    "id": 30,
+    "name": "Aptitude Mastery",
+    "category": "Books",
+    "brand": "CareerPath",
+    "price": 1600,
+    "stock": 95,
+    "rating": 4.5,
+    "discount": 10
+  },
+  {
+    "id": 31,
+    "name": "Yoga Mat",
+    "category": "Fitness",
+    "brand": "FitZone",
+    "price": 1200,
+    "stock": 50,
+    "rating": 4.3,
+    "discount": 15
+  },
+  {
+    "id": 32,
+    "name": "Dumbbell Set",
+    "category": "Fitness",
+    "brand": "FitZone",
+    "price": 3500,
+    "stock": 40,
+    "rating": 4.4,
+    "discount": 12
+  },
+  {
+    "id": 33,
+    "name": "Treadmill",
+    "category": "Fitness",
+    "brand": "RunPro",
+    "price": 55000,
+    "stock": 6,
+    "rating": 4.6,
+    "discount": 10
+  },
+  {
+    "id": 34,
+    "name": "Exercise Bike",
+    "category": "Fitness",
+    "brand": "RunPro",
+    "price": 30000,
+    "stock": 8,
+    "rating": 4.5,
+    "discount": 9
+  },
+  {
+    "id": 35,
+    "name": "Skipping Rope",
+    "category": "Fitness",
+    "brand": "FitZone",
+    "price": 600,
+    "stock": 120,
+    "rating": 4.2,
+    "discount": 20
+  },
+  {
+    "id": 36,
+    "name": "Smart Watch",
+    "category": "Electronics",
+    "brand": "Mobio",
+    "price": 12000,
+    "stock": 25,
+    "rating": 4.4,
+    "discount": 8
+  },
+  {
+    "id": 37,
+    "name": "Tablet",
+    "category": "Electronics",
+    "brand": "TechX",
+    "price": 28000,
+    "stock": 14,
+    "rating": 4.3,
+    "discount": 6
+  },
+  {
+    "id": 38,
+    "name": "Power Bank",
+    "category": "Electronics",
+    "brand": "Mobio",
+    "price": 2000,
+    "stock": 60,
+    "rating": 4.2,
+    "discount": 10
+  },
+  {
+    "id": 39,
+    "name": "Printer",
+    "category": "Electronics",
+    "brand": "PrintPro",
+    "price": 9000,
+    "stock": 20,
+    "rating": 4.1,
+    "discount": 7
+  },
+  {
+    "id": 40,
+    "name": "External Hard Drive",
+    "category": "Electronics",
+    "brand": "DataStore",
+    "price": 6000,
+    "stock": 30,
+    "rating": 4.5,
+    "discount": 12
+  },
+  {
+    "id": 41,
+    "name": "Men's Formal Shirt",
+    "category": "Fashion",
+    "brand": "UrbanWear",
+    "price": 2000,
+    "stock": 70,
+    "rating": 4.3,
+    "discount": 18
+  },
+  {
+    "id": 42,
+    "name": "Women's Kurti",
+    "category": "Fashion",
+    "brand": "UrbanWear",
+    "price": 1800,
+    "stock": 65,
+    "rating": 4.2,
+    "discount": 16
+  },
+  {
+    "id": 43,
+    "name": "Running Shoes",
+    "category": "Fashion",
+    "brand": "Stride",
+    "price": 3500,
+    "stock": 50,
+    "rating": 4.5,
+    "discount": 14
+  },
+  {
+    "id": 44,
+    "name": "Casual Jeans",
+    "category": "Fashion",
+    "brand": "ActiveFit",
+    "price": 2800,
+    "stock": 55,
+    "rating": 4.1,
+    "discount": 20
+  },
+  {
+    "id": 45,
+    "name": "Leather Belt",
+    "category": "Fashion",
+    "brand": "ActiveFit",
+    "price": 900,
+    "stock": 85,
+    "rating": 4,
+    "discount": 22
+  },
+  {
+    "id": 46,
+    "name": "Bed Frame",
+    "category": "Furniture",
+    "brand": "HomeEase",
+    "price": 25000,
+    "stock": 9,
+    "rating": 4.6,
+    "discount": 10
+  },
+  {
+    "id": 47,
+    "name": "Wardrobe",
+    "category": "Furniture",
+    "brand": "WoodCraft",
+    "price": 32000,
+    "stock": 6,
+    "rating": 4.7,
+    "discount": 12
+  },
+  {
+    "id": 48,
+    "name": "Coffee Table",
+    "category": "Furniture",
+    "brand": "HomeEase",
+    "price": 7000,
+    "stock": 18,
+    "rating": 4.3,
+    "discount": 8
+  },
+  {
+    "id": 49,
+    "name": "Wall Shelf",
+    "category": "Furniture",
+    "brand": "WoodCraft",
+    "price": 3500,
+    "stock": 22,
+    "rating": 4.2,
+    "discount": 5
+  },
+  {
+    "id": 50,
+    "name": "TV Stand",
+    "category": "Furniture",
+    "brand": "HomeEase",
+    "price": 12000,
+    "stock": 15,
+    "rating": 4.4,
+    "discount": 9
+  }
+]
